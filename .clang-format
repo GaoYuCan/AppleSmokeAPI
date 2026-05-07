@@ -1,0 +1,8 @@
+BasedOnStyle: Google
+ColumnLimit: 140
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+DerivePointerAlignment: false
+PointerAlignment: Left
+Standard: c++20
